@@ -1,0 +1,16 @@
+:root{
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.counter-container{
+  display: flex;
+  gap: 1em;
+  justify-content: center;
+
+  & button,
+  & span{
+    font-size: 16pt;
+
+  }
+
+}
